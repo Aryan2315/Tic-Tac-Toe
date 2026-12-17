@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>TIC TAC TOE</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>TIC TAC TOE</h1>
+
+    <!-- Winner Message -->
+
+    <div class="msg-container hide">
+
+        <p id="msg">WINNER!!!</p>
+
+    </div>
+
+
+    <main>
+
+        <div class="main-container">
+
+            <!-- Winner Table -->
+
+            <div id="Winner-table">
+
+                <table border="2" id="table">
+
+                    <tr>
+                        <th>Winner-X</th>
+                        <th>Winner-O</th>
+                    </tr>
+
+                    <tr>
+                        <td id="winnerX">0</td>
+                        <td id="winnerO">0</td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+
+            <!-- Tic Tac Toe Board -->
+
+            <div class="container">
+
+                <div class="game">
+
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Game Buttons -->
+
+        <button id="reset-btn">Reset Game</button>
+
+        <button id="new-btn">New Game</button>
+
+    </main>
+
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
